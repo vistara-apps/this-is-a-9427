@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply dark;
+  }
+  
+  body {
+    @apply bg-dark-bg text-dark-text;
+  }
+}
+
+@layer components {
+  .dashboard-card {
+    @apply bg-dark-card border border-gray-700 rounded-lg p-6 shadow-dark-card;
+  }
+  
+  .metric-card {
+    @apply dashboard-card hover:bg-gray-800 transition-colors duration-200;
+  }
+  
+  .nav-item {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg transition-colors duration-200 hover:bg-dark-card;
+  }
+  
+  .nav-item.active {
+    @apply bg-accent text-white;
+  }
+  
+  .btn-primary {
+    @apply bg-accent hover:bg-blue-600 text-white px-4 py-2 rounded-md transition-colors duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-dark-card hover:bg-gray-700 text-dark-text border border-gray-600 px-4 py-2 rounded-md transition-colors duration-200;
+  }
+}
